@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>new-1</title>
+   <link rel="stylesheet" href="style.css">
+
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+</head>
+<body>
+    <div class="slider-parent">
+        <div class="slider-item">
+    <div class="bxslider">
+  <div><img src="images/pic.jpeg" /></div>
+  <div><img src="images/Screenshot_5.png" /></div>
+  <div><img src="images/WhatsApp Image 2024-08-27 at 19.47.58_df97f3d8.jpg" /></div>
+        </div>
+        </div>
+
+  </div>
+
+  <script>
+     // it is for bxslider
+      $(function(){
+    $('.bxslider').bxSlider({
+      mode: 'horizontal',
+      captions: true,
+      slideWidth: 550,
+      auto:1500,
+      auto:true,
+      pager:false,
+      controls:false,
+      keyboardEnabled:true,
+      pause:3000,
+
+    });
+  });
+   // it is for bxslider
+  </script>
+
+<!-- header start -->
+ <div class="header">
+    <!-- main-body start -->
+    <div class="main-body">
+
+        <!-- main-logo start -->
+       <div class="main-logo">
+        <img src="images/WhatsApp Image 2024-08-27 at 19.47.58_df97f3d8.jpg" alt="photos">
+       </div>
+        <!-- main-logo end -->
+
+        <!-- main-menu start -->
+       <div class="main-menu">
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">content</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">controls</a></li>
+                <li><a href="#">About us</a></li>
+            </ul>
+        </nav>
+       </div>
+        <!-- main-menu end -->
+    </div>
+    <!-- main-bodyend-->
+ </div>
+ <!-- header end -->
+</body>
+</html>
